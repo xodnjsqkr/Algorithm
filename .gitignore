@@ -331,5 +331,6 @@ pip-selfcheck.json
 
 [0-9]*
 ![0-9]*.* 
+.vscode
 
 # End of https://www.toptal.com/developers/gitignore/api/linux,visualstudiocode,c,c++,java,python,venv,git
