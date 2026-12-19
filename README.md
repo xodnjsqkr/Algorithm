@@ -1,7 +1,7 @@
 # 알고리즘 문제를 풀고 풀이 코드를 기록하는 repository 입니다
 
 풀이자 정보<br>
-> 백준 : [![Solved.ac 프로필](https://mazassumnida.wtf)](https://solved.ac)
+> 백준 : [![Solved.ac taewon0757](https://mazassumnida.wtf)](https://solved.ac)
 > codeup : [codeup](https://codeup.kr/userinfo.php?user=xodnjsqkr)
 
 푼 문제 위치 링크
